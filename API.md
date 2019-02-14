@@ -43,6 +43,7 @@
   * ProjectileLaunchEvent
   * EntityDamageEvent
 
-> 추가적으로 필요한 Event가 있다면, `GameListener.registerPassive(Class<? extends Event> event)`로 등록하시면 됩니다.
+> 추가적으로 필요한 Event가 있다면,
+`GameListener.registerPassive(Class<? extends Event> event)`로 등록하시면 됩니다.
 
 **onRestrictClear** : 능력이 활성화될 때 호출됩니다.
