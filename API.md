@@ -46,3 +46,17 @@
 > 추가적으로 필요한 Event는 `GameListener.registerPassive(Class<? extends Event> event)`로 등록하시면 됩니다.
 
 **onRestrictClear** : 능력이 활성화될 때 호출됩니다.
+
+## 타이머
+> 타이머는 세가지 종류가 있습니다.
+* TimerBase
+  * 기본적인 타이머입니다.
+  * 일반 타이머와 반전 타이머의 두가지 형태가 있으며, 타이머 중 가장 범용성이 있는 타이머입니다.
+* CooldownTimer
+  * TimerBase를 상속받는 쿨타임 타이머입니다.
+  * 쿨타임을 관리하는데 사용되며, `isCooldown()` 메소드를 호출하면 플레이어에게 쿨타임 안내 메시지를 전송합니다.
+* DurationTimer
+  * TimerBase를 상속받는 지속 스킬 타이머입니다.
+  * 지속 스킬을 관리하는데 사용되며, `isDuration()` 메소드를 호출하면 플레이어에게 지속 시간 안내 메시지를 전송합니다.
+  * 지속 시간이 끝나면 CooldownTimer를 시작시킵니다.
+> `isCooldown()` 메소드와 `isDuration()` 메소드는 플레이어에게 안내 메시지를 전송하는 동시에 boolean을 반환합니다.
