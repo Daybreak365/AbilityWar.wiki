@@ -42,6 +42,7 @@
   * ProjectileHitEvent
   * ProjectileLaunchEvent
   * EntityDamageEvent
+  * PlayerDeathEvent
 
 > 추가적으로 필요한 Event는 `GameListener.registerPassive(Class<? extends Event> event)`로 등록하시면 됩니다.
 
