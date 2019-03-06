@@ -2,24 +2,31 @@
 ## 능력 만들기
 > 아래는 능력의 기본 틀입니다.
 
+    @AbilityManifest(Name = "능력 이름", Rank = Rank.A)
 	public class Ability extends AbilityBase {
 	
-		public Ability(Player player) {
-			super(player, "능력 이름", Rank.A,
-					ChatColor.translateAlternateColorCodes('&', "&f능력 설명"));
+		public Ability(Participant participant) {
+			super(participant,
+			             ChatColor.translateAlternateColorCodes('&', "&f능력 설명"),
+                                 ChatColor.translateAlternateColorCodes('&', "&f능력 설명"));
 		}
 		
 		@Override
-		public boolean ActiveSkill(ActiveMaterialType arg0, ActiveClickType arg1) {
+		public boolean ActiveSkill(MaterialType mt, ClickType ct) {
 			// TODO Auto-generated method stub
 			return false;
 		}
 		
 		@Override
-		public void PassiveSkill(Event arg0) {
+		public void PassiveSkill(Event event) {
 			// TODO Auto-generated method stub
 		}
 		
+	        @Override
+	        public void TargetSkill(MaterialType mt, Entity entity) {
+			// TODO Auto-generated method stub
+                }
+	
 		@Override
 		public void onRestrictClear() {
 			// TODO Auto-generated method stub
@@ -28,10 +35,10 @@
 	}
 
 **ActiveSkill** : 액티브 능력을 만들 때 사용합니다.
-* ActiveMaterialType
+* MaterialType
   * Iron_Ingot
   * Gold_Ingot
-* ActiveClickType
+* ClickType
   * RightClick
   * LeftClick
 
@@ -45,6 +52,13 @@
   * PlayerDeathEvent
 
 > 추가적으로 필요한 Event는 `GameListener.registerPassive(Class<? extends Event> event)`로 등록하시면 됩니다.
+
+**TargetSkill** : 타겟팅 능력을 만들 때 사용합니다.
+* MaterialType : 대상을 타격할 때 사용한 아이템
+  * Iron_Ingot
+  * Gold_Ingot
+* Entity : 타격한 대상.
+           허공을 타격했을 경우 null이 될 수 있습니다. null일 경우에 쿨타임을 보여주는 식으로 해두시면 됩니다.
 
 **onRestrictClear** : 능력이 활성화될 때 호출됩니다.
 
