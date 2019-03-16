@@ -5,5 +5,5 @@
 - 명령어 목록
 ### [능력](https://github.com/Marlang365/AbilityWar/wiki/%EB%8A%A5%EB%A0%A5)
 - 능력 목록
-### [API](https://github.com/Marlang365/AbilityWar/wiki/API)
-- API 사용법
+### API
+- [능력 만들기](https://github.com/Marlang365/AbilityWar/wiki/%EB%8A%A5%EB%A0%A5-%EB%A7%8C%EB%93%A4%EA%B8%B0)
