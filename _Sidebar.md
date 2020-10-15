@@ -7,5 +7,5 @@
 - 능력 목록
 ### 개발
 - 능력 개발
-  - [능력을 만나보세요](https://github.com/DayBreak365/AbilityWar/wiki/%EB%8A%A5%EB%A0%A5-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+  - [능력을 만나보세요](https://github.com/DayBreak365/AbilityWar/wiki/%EB%8A%A5%EB%A0%A5%EC%9D%84-%EB%A7%8C%EB%82%98%EB%B3%B4%EC%84%B8%EC%9A%94)
   - [타이머](https://github.com/DayBreak365/AbilityWar/wiki/%ED%83%80%EC%9D%B4%EB%A8%B8)
