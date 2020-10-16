@@ -16,3 +16,4 @@
 - 유틸
   - [NMS](https://github.com/DayBreak365/AbilityWar/wiki/NMS)
   - [Damages](https://github.com/DayBreak365/AbilityWar/wiki/Damages)
+  - [LocationUtil](https://github.com/DayBreak365/AbilityWar/wiki/LocationUtil)
