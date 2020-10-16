@@ -16,7 +16,7 @@ void clearTitle(Player player);
 void sendTitle(Player player, String title, String subtitle, int fadeIn, int stay, int fadeOut);
 ```
 ```Java
-// player의 공격 쿨타임을 반환합니다. (**0.0** ~ **1.0**)
+// player의 공격 쿨타임을 반환합니다. (0.0 ~ 1.0)
 float getAttackCooldown(Player player);
 ```
 ```Java
